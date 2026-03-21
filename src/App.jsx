@@ -7,6 +7,8 @@ function App() {
   // Dark mode state
   const [isDark, setIsDark] = useState(false)
   
+  // Text input state
+  const [textInput, setTextInput] = useState("")
 
   return (
     <>
@@ -26,9 +28,12 @@ function App() {
         style={{
           background: isDark ? "black" : "white",
           padding: "20px",
-          marginTop: "20px",
+          margin: "20px",
         }}
       ></div>
+
+      <input type="text" value={textInput} onChange={(e) => setTextInput(e.target.value)}></input>
+      <p>You typed:{textInput} </p>
 
     </>
   )
